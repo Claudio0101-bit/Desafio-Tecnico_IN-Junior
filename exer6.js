@@ -1,5 +1,5 @@
 /*
-    Exercício 6 do Desafio Técnico - Processo Seletivo da IN Junior
+    Exercício 6 do Desafio Técnico - Processo Seletivo da {IN} Junior
     Autor: Cláudio Pires Salgado
 
     Programa de Cálculo da Sequência de Fibonacci.
@@ -11,25 +11,44 @@ const rl = readline.createInterface({
     output: process.stdout
 });
 
+// Objeto para armazenar os termos já calculados (memoização)
+const memo = {};
+
+// Função Recursiva com Memoização: cada termo é calculado uma única vez,
+// evitando o crescimento exponencial de chamadas da recursão simples.
+// Usa BigInt (0n, 1n) para manter a precisão em termos muito grandes:
+// a partir do 79º termo, os valores passam de Number.MAX_SAFE_INTEGER
 function fibonacci(n) {
     if (n === 0) {
-        return 0;
+        return 0n;
     } else if (n === 1) {
-        return 1;
+        return 1n;
     }
-    else {
-        return fibonacci(n - 1) + fibonacci(n - 2);
+    if (memo[n] === undefined) {
+        memo[n] = fibonacci(n - 1) + fibonacci(n - 2);
     }
+    return memo[n];
 }
 
-// Solicita ao usuário um número inteiro não negativo para exibir a sequência de Fibonacci até a quantidade do número
-console.log('\n------------- Programa de Exibição da Sequência de Fibonacci ------------');
-rl.question('Digite um número inteiro não negativo para calcular a sequência de Fibonacci até essa quantidade: ', function(number) {
-    let n = parseInt(number);
+// Função Principal que Solicita ao Usuário um Número Inteiro Não Negativo (em loop, validando a entrada)
+// e exibe a Sequência de Fibonacci até essa quantidade de termos
+function requestNumber() {
+    rl.question('Digite um número inteiro não negativo para calcular a sequência de Fibonacci até essa quantidade: ', function(number) {
+        let n = Number(number.trim());
 
-    for (let i = 0; i < n; i++) {
-        console.log(fibonacci(i));
-    }
-    rl.close();
-});
+        if (number.trim() === '' || !Number.isInteger(n) || n < 0) {
+            console.log('\nEntrada inválida. São aceitos apenas números inteiros não negativos.\n');
+            requestNumber();
+            return;
+        }
+
+        for (let i = 0; i < n; i++) {
+            console.log(fibonacci(i).toString()); // toString() evita exibir o sufixo "n" do BigInt
+        }
+        rl.close();
+    });
+}
+
+console.log('\n------------- Programa de Exibição da Sequência de Fibonacci ------------');
+requestNumber();
 

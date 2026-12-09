@@ -1,5 +1,5 @@
 /*
-    Exercício 8 do Desafio Técnico - Processo Seletivo da IN Junior
+    Exercício 8 do Desafio Técnico - Processo Seletivo da {IN} Junior
     Autor: Cláudio Pires Salgado
 
     Programa de Contagem de Livros por Categoria

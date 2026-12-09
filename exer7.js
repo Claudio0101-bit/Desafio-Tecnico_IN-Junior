@@ -1,5 +1,5 @@
 /*
-    Exercício 7 do Desafio Técnico - Processo Seletivo da IN Junior
+    Exercício 7 do Desafio Técnico - Processo Seletivo da {IN} Junior
     Autor: Cláudio Pires Salgado
 
     Programa de Detecção de Palíndromos
@@ -14,8 +14,13 @@ const rl = readline.createInterface({
 console.log('\n------------- Programa de Detecção de Palíndromos ------------');
 rl.question('Digite uma palavra ou frase para verificar se é um palíndromo: ', function(string) {
 
-    // Removendo espaços e pontuações e convertendo para minúsculas
-    s = string.toLowerCase().replace(/[^a-z0-9]/g, '');
+    // Convertendo para minúsculas, removendo os acentos (mantendo a letra base: "ó" -> "o")
+    // e, por fim, removendo espaços e pontuações
+    let s = string
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[̀-ͯ]/g, '')
+        .replace(/[^a-z0-9]/g, '');
 
     // Invertendo a string para comparação
     let reversedS = s.split('').reverse().join('');

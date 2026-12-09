@@ -1,5 +1,5 @@
 /*
-    Exercício 10 do Desafio Técnico - Processo Seletivo da IN Junior
+    Exercício 13 do Desafio Técnico - Processo Seletivo da {IN} Junior
     Autor: Cláudio Pires Salgado
 
     Programa de Gerenciamento de Time de Futebol.

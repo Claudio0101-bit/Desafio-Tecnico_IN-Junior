@@ -1,5 +1,5 @@
 /*
-    Exercício 9 do Desafio Técnico - Processo Seletivo da IN Junior
+    Exercício 9 do Desafio Técnico - Processo Seletivo da {IN} Junior
     Autor: Cláudio Pires Salgado
 
     Programa de Retorno de Autores.

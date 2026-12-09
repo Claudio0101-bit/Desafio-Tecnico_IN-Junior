@@ -1,5 +1,5 @@
 /*
-    Exercício 12 do Desafio Técnico - Processo Seletivo da IN Junior
+    Exercício 12 do Desafio Técnico - Processo Seletivo da {IN} Junior
     Autor: Cláudio Pires Salgado
 
     Programa de Busca por Elemento Único.
@@ -23,7 +23,7 @@ function encontrarElementoUnico(arr) {
 }
 
 // Matriz com Arrays de Inteiros para Teste da Função 'encontrarElementoUnico'
-examples = [
+const examples = [
     [1, 2, 3, 2, 1],
     [4, 5, 6, 5, 4, 6, 7],
     [10, 20, 10, 30, 20, 40, 30],

@@ -1,5 +1,5 @@
 /*
-    Exercício 10 do Desafio Técnico - Processo Seletivo da IN Junior
+    Exercício 10 do Desafio Técnico - Processo Seletivo da {IN} Junior
     Autor: Cláudio Pires Salgado
 
     Programa de uma Central de Atendimento.

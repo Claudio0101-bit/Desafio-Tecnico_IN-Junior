@@ -1,5 +1,5 @@
 /*
-    Exercício 3 do Desafio Técnico - Processo Seletivo da IN Junior
+    Exercício 3 do Desafio Técnico - Processo Seletivo da {IN} Junior
     Autor: Cláudio Pires Salgado
 
     Programa com uma Função de Verificação de Idades.

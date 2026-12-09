@@ -1,0 +1,40 @@
+{
+  "name": "desafio-tecnico-in-junior",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Soluções em JavaScript (Node.js) do Desafio Técnico do Processo Seletivo 26.1 da {IN} Junior.",
+  "author": "Cláudio Pires Salgado",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Claudio0101-bit/Desafio-Tecnico_IN-Junior.git"
+  },
+  "homepage": "https://github.com/Claudio0101-bit/Desafio-Tecnico_IN-Junior#readme",
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "logica-de-programacao",
+    "desafio-tecnico",
+    "processo-seletivo",
+    "empresa-junior",
+    "in-junior"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
+  "scripts": {
+    "exer1": "node exer1.js",
+    "exer2": "node exer2.js",
+    "exer3": "node exer3.js",
+    "exer4": "node exer4.js",
+    "exer5": "node exer5.js",
+    "exer6": "node exer6.js",
+    "exer7": "node exer7.js",
+    "exer8": "node exer8.js",
+    "exer9": "node exer9.js",
+    "exer10": "node exer10.js",
+    "exer11": "node exer11.js",
+    "exer12": "node exer12.js",
+    "exer13": "node exer13.js"
+  }
+}

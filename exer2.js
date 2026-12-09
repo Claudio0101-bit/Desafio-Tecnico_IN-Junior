@@ -1,5 +1,5 @@
 /*
-    Exercício 2 do Desafio Técnico - Processo Seletivo da IN Junior
+    Exercício 2 do Desafio Técnico - Processo Seletivo da {IN} Junior
     Autor: Cláudio Pires Salgado
 
     Programa de Cálculo de Fatorial com Validação de Entrada e Repetição.
